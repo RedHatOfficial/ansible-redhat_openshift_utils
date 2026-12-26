@@ -9,7 +9,7 @@ Performs a rolling (one host at a time) operating system (OS) update and/or upgr
 
 #### Assumptions
 * etcd is deployed to masters
-  * pull request welcome to make this work with etcd either on masters or on seperate nodes
+  * pull request welcome to make this work with etcd either on masters or on separate nodes
 
 #### Required groups
 * masters
